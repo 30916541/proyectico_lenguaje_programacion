@@ -23,7 +23,3 @@ Este proyecto académico desarrollado en Python demuestra la integración con la
 2. Activa el entorno virtual: `source env/bin/activate`
 3. Configura tu clave API en un archivo `.env`: `GROQ_API_KEY=tu_clave`
 4. Ejecuta un script: `python con_todo.py`
-
-## Autor
-
-Juan - Estudiante de Lenguajes de Programación, Universidad [Nombre de la Universidad]
